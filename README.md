@@ -10,20 +10,20 @@ The project demonstrates a complete analytics workflow using **Python, MySQL, an
 
 ## Table of Contents
 
-1. [Project Overview](#project-overview)
-2. [Business Objectives](#business-objectives)
-3. [Tools and Technologies](#tools-and-technologies)
-4. [Dataset Overview](#dataset-overview)
-5. [Repository Structure](#repository-structure)
-6. [Project Workflow](#project-workflow)
-7. [Data Cleaning and Preparation](#data-cleaning-and-preparation)
-8. [Database Design](#database-design)
-9. [SQL Analysis](#sql-analysis)
-10. [Power BI Dashboards](#power-bi-dashboards)
-11. [Key Metrics and Definitions](#key-metrics-and-definitions)
-12. [How to Run the Project](#how-to-run-the-project)
-13. [Data Quality Notes and Limitations](#data-quality-notes-and-limitations)
-14. [Skills Demonstrated](#skills-demonstrated)
+1. Project Overview
+2. Business Objectives
+3. Tools and Technologies
+4. Dataset Overview
+5. Repository Structure
+6. Project Workflow
+7. Data Cleaning and Preparation
+8. Database Design
+9. SQL Analysis
+10. Power BI Dashboards
+11. Key Metrics and Definitions
+12. How to Run the Project
+13. Data Quality Notes and Limitations
+14. Skills Demonstrated
 
 ---
 
