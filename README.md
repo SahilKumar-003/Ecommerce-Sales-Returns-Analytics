@@ -124,12 +124,12 @@ Ecommerce_Sales_Returns_Analytics/
 │   └── business_questions.sql
 │
 ├── processed/
-│   ├── customers.csv
-│   ├── products.csv
-│   ├── orders.csv
-│   ├── order_items.csv
-│   ├── payments.csv
-│   └── refunds.csv
+│   ├── customers_cleaned.csv
+│   ├── products_cleaned.csv
+│   ├── orders_cleaned.csv
+│   ├── order_items_cleaned.csv
+│   ├── payments_cleaned.csv
+│   └── refunds_cleaned.csv
 │
 ├── raw/
 │   ├── customers.csv
