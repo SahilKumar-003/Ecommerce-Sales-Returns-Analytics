@@ -1,0 +1,501 @@
+product_id,product_name,category,subcategory,brand,unit_cost_inr,list_price_inr,model_name
+PROD00001,UrbanNest Women Clothing,Fashion,Women Clothing,TechEdge,847.51,23607.53,Model 001
+PROD00002,UrbanNest Smartphones,Electronics,Smartphones,Veda,6490.82,20393.72,Model 002
+PROD00003,Stride Laptops,Electronics,Laptops,UrbanNest,6726.89,13539.64,Model 003
+PROD00004,Aarohi Men Clothing,Fashion,Men Clothing,UrbanNest,7680.3,9062.75,Model 004
+PROD00005,HomeCraft Appliances,Home & Kitchen,Appliances,Aster,12360.45,14585.33,Model 005
+PROD00006,Nova Accessories,Electronics,Accessories,Stride,1050.96,21954.2,Model 006
+PROD00007,Stride Laptops,Electronics,Laptops,TechEdge,1633.29,6002.33,Model 007
+PROD00008,Aarohi Footwear,Fashion,Footwear,HomeCraft,13005.31,15346.27,Model 008
+PROD00009,TechEdge Educational,Books,Educational,Aster,4329.66,28232.97,Model 009
+PROD00010,PixelPro Appliances,Home & Kitchen,Appliances,Aarohi,15428.36,18205.46,Model 010
+PROD00011,Aarohi Appliances,Home & Kitchen,Appliances,Stride,15546.65,19144.39,Model 011
+PROD00012,PureGlow Skincare,Beauty,Skincare,Stride,1213.04,25995.63,Model 012
+PROD00013,TechEdge Accessories,Electronics,Accessories,Stride,2759.6,15872.17,Model 013
+PROD00014,UrbanNest Footwear,Fashion,Footwear,Nova,9469.78,11174.34,Model 014
+PROD00015,Aster Haircare,Beauty,Haircare,Aster,14456.69,17058.89,Model 015
+PROD00016,Veda Haircare,Beauty,Haircare,Veda,14373.74,16961.01,Model 016
+PROD00017,PixelPro Skincare,Beauty,Skincare,HomeCraft,1461.53,1724.61,Model 017
+PROD00018,PureGlow Outdoor,Sports,Outdoor,Aster,3949.34,4660.22,Model 018
+PROD00019,PixelPro Equipment,Sports,Equipment,TechEdge,12791.09,29167.44,Model 019
+PROD00020,TechEdge Haircare,Beauty,Haircare,PixelPro,5985.1,7062.42,Model 020
+PROD00021,Veda Accessories,Electronics,Accessories,Nova,3748.46,29686.77,Model 021
+PROD00022,UrbanNest Men Clothing,Fashion,Men Clothing,TechEdge,13663.87,27263.08,Model 022
+PROD00023,Veda Footwear,Fashion,Footwear,Stride,1443.37,29678.87,Model 023
+PROD00024,Veda Home Decor,Home & Kitchen,Home Decor,Nova,17952.41,21183.84,Model 024
+PROD00025,Stride Furniture,Home & Kitchen,Furniture,Stride,972.91,17243.11,Model 025
+PROD00026,Nova Women Clothing,Fashion,Women Clothing,PureGlow,14307.07,16882.34,Model 026
+PROD00027,Veda Women Clothing,Fashion,Women Clothing,PixelPro,4123.21,11271.65,Model 027
+PROD00028,Stride Audio,Electronics,Audio,Nova,8779.3,10359.57,Model 028
+PROD00029,Aarohi Accessories,Electronics,Accessories,UrbanNest,13071.45,23130.79,Model 029
+PROD00030,Stride Makeup,Beauty,Makeup,Aarohi,5867.31,7813.95,Model 030
+PROD00031,Stride Women Clothing,Fashion,Women Clothing,PureGlow,10096.1,26265.83,Model 031
+PROD00032,PureGlow Men Clothing,Fashion,Men Clothing,Stride,15614.35,21129.47,Model 032
+PROD00033,Nova Skincare,Beauty,Skincare,HomeCraft,12187.19,14380.88,Model 033
+PROD00034,UrbanNest Accessories,Fashion,Accessories,TechEdge,9144.48,10790.49,Model 034
+PROD00035,TechEdge Equipment,Sports,Equipment,Stride,3033.84,3579.93,Model 035
+PROD00036,Nova Outdoor,Sports,Outdoor,Veda,14307.91,16883.33,Model 036
+PROD00037,Stride Sportswear,Sports,Sportswear,Aster,12221.94,14421.89,Model 037
+PROD00038,UrbanNest Makeup,Beauty,Makeup,PixelPro,1358.85,3406.6,Model 038
+PROD00039,Stride Makeup,Beauty,Makeup,UrbanNest,5833.48,7147.48,Model 039
+PROD00040,Stride Haircare,Beauty,Haircare,Aarohi,3535.36,23555.97,Model 040
+PROD00041,Stride Educational,Books,Educational,HomeCraft,5342.09,20261.69,Model 041
+PROD00042,Aster Makeup,Beauty,Makeup,Aster,9939.17,20881.64,Model 042
+PROD00043,Nova Makeup,Beauty,Makeup,Veda,3337.7,9551.11,Model 043
+PROD00044,Aster Men Clothing,Fashion,Men Clothing,UrbanNest,13741.52,17783.45,Model 044
+PROD00045,UrbanNest Fitness,Sports,Fitness,PureGlow,15199.31,17935.19,Model 045
+PROD00046,TechEdge Men Clothing,Fashion,Men Clothing,Aster,16370.75,19317.48,Model 046
+PROD00047,Aarohi Fitness,Sports,Fitness,HomeCraft,7914.75,9339.4,Model 047
+PROD00048,UrbanNest Skincare,Beauty,Skincare,Stride,10315.24,12171.98,Model 048
+PROD00049,HomeCraft Women Clothing,Fashion,Women Clothing,PureGlow,12835.68,15146.1,Model 049
+PROD00050,Aster Accessories,Fashion,Accessories,Nova,12226.42,14427.18,Model 050
+PROD00051,Nova Footwear,Fashion,Footwear,Veda,9263.98,11776.59,Model 051
+PROD00052,TechEdge Accessories,Electronics,Accessories,TechEdge,6977.77,8233.77,Model 052
+PROD00053,Stride Footwear,Fashion,Footwear,Aster,14632.77,26409.96,Model 053
+PROD00054,TechEdge Furniture,Home & Kitchen,Furniture,PixelPro,1009.78,4274.58,Model 054
+PROD00055,HomeCraft Furniture,Home & Kitchen,Furniture,Aarohi,5665.26,20309.21,Model 055
+PROD00056,HomeCraft Outdoor,Sports,Outdoor,HomeCraft,13826.04,16314.73,Model 056
+PROD00057,HomeCraft Kitchenware,Home & Kitchen,Kitchenware,Aarohi,15874.28,26300.78,Model 057
+PROD00058,PixelPro Accessories,Electronics,Accessories,Stride,6610.3,11435.65,Model 058
+PROD00059,Aster Equipment,Sports,Equipment,Veda,8843.95,27879.14,Model 059
+PROD00060,Veda Accessories,Electronics,Accessories,PureGlow,11060.18,21132.74,Model 060
+PROD00061,Nova Fiction,Books,Fiction,Aster,3238.75,3821.72,Model 061
+PROD00062,Nova Men Clothing,Fashion,Men Clothing,TechEdge,11242.78,29190.68,Model 062
+PROD00063,TechEdge Men Clothing,Fashion,Men Clothing,PixelPro,7993.76,9432.64,Model 063
+PROD00064,UrbanNest Children,Books,Children,Veda,12023.44,23160.35,Model 064
+PROD00065,HomeCraft Personal Care,Beauty,Personal Care,Aster,6766.82,28557.48,Model 065
+PROD00066,Nova Skincare,Beauty,Skincare,PixelPro,17724.91,20915.39,Model 066
+PROD00067,UrbanNest Audio,Electronics,Audio,PixelPro,11661.75,13760.86,Model 067
+PROD00068,TechEdge Accessories,Electronics,Accessories,Aarohi,2218.11,21913.31,Model 068
+PROD00069,PixelPro Fiction,Books,Fiction,UrbanNest,6106.53,23912.35,Model 069
+PROD00070,Aster Outdoor,Sports,Outdoor,HomeCraft,11090.16,13086.39,Model 070
+PROD00071,PixelPro Appliances,Home & Kitchen,Appliances,PixelPro,2904.82,14249.18,Model 071
+PROD00072,Aarohi Fitness,Sports,Fitness,Nova,3910.69,4614.61,Model 072
+PROD00073,PixelPro Accessories,Fashion,Accessories,UrbanNest,16119.94,19021.53,Model 073
+PROD00074,HomeCraft Accessories,Fashion,Accessories,HomeCraft,17538.05,23090.28,Model 074
+PROD00075,Stride Haircare,Beauty,Haircare,Stride,3832.4,22191.24,Model 075
+PROD00076,Aarohi Audio,Electronics,Audio,Stride,11692.01,17078.96,Model 076
+PROD00077,Stride Footwear,Fashion,Footwear,Stride,749.25,4218.99,Model 077
+PROD00078,Aarohi Footwear,Fashion,Footwear,Aarohi,9512.82,11225.13,Model 078
+PROD00079,UrbanNest Sportswear,Sports,Sportswear,Aster,17964.75,21198.4,Model 079
+PROD00080,Aster Men Clothing,Fashion,Men Clothing,Aarohi,7960.16,22679.41,Model 080
+PROD00081,Aarohi Footwear,Fashion,Footwear,HomeCraft,5528.66,15619.78,Model 081
+PROD00082,Stride Men Clothing,Fashion,Men Clothing,TechEdge,11233.75,13858.01,Model 082
+PROD00083,UrbanNest Furniture,Home & Kitchen,Furniture,HomeCraft,16741.02,19754.4,Model 083
+PROD00084,HomeCraft Skincare,Beauty,Skincare,Aarohi,2793.57,6162.94,Model 084
+PROD00085,TechEdge Home Decor,Home & Kitchen,Home Decor,TechEdge,13159.48,26822.41,Model 085
+PROD00086,UrbanNest Personal Care,Beauty,Personal Care,Veda,7308.57,8624.11,Model 086
+PROD00087,Stride Accessories,Fashion,Accessories,Nova,593.65,18371.27,Model 087
+PROD00088,PixelPro Furniture,Home & Kitchen,Furniture,Nova,11539.38,13616.47,Model 088
+PROD00089,Veda Sportswear,Sports,Sportswear,Aster,9936.18,11724.69,Model 089
+PROD00090,Nova Sportswear,Sports,Sportswear,Stride,4941.47,5830.93,Model 090
+PROD00091,Aster Accessories,Electronics,Accessories,PureGlow,15815.03,19803.89,Model 091
+PROD00092,PixelPro Appliances,Home & Kitchen,Appliances,HomeCraft,17090.48,20166.77,Model 092
+PROD00093,Aster Sportswear,Sports,Sportswear,PureGlow,1277.12,1547.83,Model 093
+PROD00094,PixelPro Women Clothing,Fashion,Women Clothing,Aarohi,546.19,7236.26,Model 094
+PROD00095,Nova Kitchenware,Home & Kitchen,Kitchenware,Veda,1669.53,29729.31,Model 095
+PROD00096,PureGlow Smartphones,Electronics,Smartphones,Aarohi,17643.18,20818.95,Model 096
+PROD00097,Veda Non-fiction,Books,Non-fiction,Aster,16187.25,19100.95,Model 097
+PROD00098,PureGlow Accessories,Fashion,Accessories,PixelPro,11049.71,13038.66,Model 098
+PROD00099,PixelPro Home Decor,Home & Kitchen,Home Decor,PixelPro,11537.12,13613.8,Model 099
+PROD00100,PixelPro Appliances,Home & Kitchen,Appliances,TechEdge,8334.17,25039.86,Model 100
+PROD00101,UrbanNest Kitchenware,Home & Kitchen,Kitchenware,Veda,15966.04,18839.93,Model 101
+PROD00102,Aarohi Audio,Electronics,Audio,TechEdge,8000.1,23106.75,Model 102
+PROD00103,Veda Smartphones,Electronics,Smartphones,Stride,9986.66,11784.26,Model 103
+PROD00104,HomeCraft Educational,Books,Educational,Aster,6506.05,8648.29,Model 104
+PROD00105,PixelPro Footwear,Fashion,Footwear,PixelPro,4956.77,27947.04,Model 105
+PROD00106,Veda Laptops,Electronics,Laptops,HomeCraft,2721.91,9761.75,Model 106
+PROD00107,TechEdge Haircare,Beauty,Haircare,Aarohi,14566.98,17189.04,Model 107
+PROD00108,PureGlow Haircare,Beauty,Haircare,Veda,7753.22,25479.5,Model 108
+PROD00109,TechEdge Footwear,Fashion,Footwear,PixelPro,2825.67,9900.35,Model 109
+PROD00110,Nova Equipment,Sports,Equipment,PixelPro,10372.2,22029.63,Model 110
+PROD00111,Aarohi Educational,Books,Educational,Nova,4874.14,7540.82,Model 111
+PROD00112,HomeCraft Women Clothing,Fashion,Women Clothing,Stride,17146.79,26514.41,Model 112
+PROD00113,Veda Accessories,Fashion,Accessories,Veda,1959.01,4187.55,Model 113
+PROD00114,PureGlow Educational,Books,Educational,Aster,11983.1,14140.06,Model 114
+PROD00115,Nova Haircare,Beauty,Haircare,Stride,10282.6,12133.47,Model 115
+PROD00116,PixelPro Equipment,Sports,Equipment,Stride,9840.2,24070.81,Model 116
+PROD00117,Veda Fitness,Sports,Fitness,UrbanNest,4776.09,20991.75,Model 117
+PROD00118,Aarohi Makeup,Beauty,Makeup,Aster,2462.47,26119.75,Model 118
+PROD00119,Aarohi Smartphones,Electronics,Smartphones,Stride,16484.24,19451.4,Model 119
+PROD00120,Nova Laptops,Electronics,Laptops,PureGlow,9005.97,26151.78,Model 120
+PROD00121,Nova Makeup,Beauty,Makeup,PixelPro,7537.2,27616.92,Model 121
+PROD00122,TechEdge Skincare,Beauty,Skincare,Stride,14903.54,18886.55,Model 122
+PROD00123,UrbanNest Kitchenware,Home & Kitchen,Kitchenware,Aarohi,338.31,19315.25,Model 123
+PROD00124,Veda Appliances,Home & Kitchen,Appliances,PureGlow,8554.78,10255.39,Model 124
+PROD00125,Nova Footwear,Fashion,Footwear,TechEdge,1591.95,8474.7,Model 125
+PROD00126,PixelPro Accessories,Electronics,Accessories,Stride,215.0,13413.76,Model 126
+PROD00127,PureGlow Accessories,Fashion,Accessories,Stride,12284.51,14495.72,Model 127
+PROD00128,Aarohi Educational,Books,Educational,PixelPro,17256.93,28699.4,Model 128
+PROD00129,TechEdge Makeup,Beauty,Makeup,HomeCraft,17933.49,21161.52,Model 129
+PROD00130,PixelPro Children,Books,Children,PixelPro,5510.99,6502.97,Model 130
+PROD00131,TechEdge Men Clothing,Fashion,Men Clothing,Nova,11303.77,15530.76,Model 131
+PROD00132,Aarohi Sportswear,Sports,Sportswear,UrbanNest,7758.05,9154.5,Model 132
+PROD00133,Nova Accessories,Electronics,Accessories,HomeCraft,1627.19,25597.85,Model 133
+PROD00134,Veda Equipment,Sports,Equipment,TechEdge,7259.7,11799.81,Model 134
+PROD00135,HomeCraft Outdoor,Sports,Outdoor,TechEdge,4216.63,12905.2,Model 135
+PROD00136,UrbanNest Accessories,Fashion,Accessories,Aster,1006.38,13566.54,Model 136
+PROD00137,TechEdge Accessories,Fashion,Accessories,Veda,13771.58,16250.46,Model 137
+PROD00138,Stride Accessories,Electronics,Accessories,UrbanNest,17359.88,20484.66,Model 138
+PROD00139,Aarohi Haircare,Beauty,Haircare,PureGlow,14694.75,17339.8,Model 139
+PROD00140,PureGlow Furniture,Home & Kitchen,Furniture,UrbanNest,7414.2,12904.74,Model 140
+PROD00141,Stride Sportswear,Sports,Sportswear,Nova,6215.73,27478.8,Model 141
+PROD00142,UrbanNest Fitness,Sports,Fitness,HomeCraft,11116.35,24468.48,Model 142
+PROD00143,UrbanNest Accessories,Fashion,Accessories,PureGlow,9547.45,28632.42,Model 143
+PROD00144,Stride Smartphones,Electronics,Smartphones,TechEdge,12771.85,16068.04,Model 144
+PROD00145,TechEdge Kitchenware,Home & Kitchen,Kitchenware,UrbanNest,7156.03,18846.12,Model 145
+PROD00146,Veda Makeup,Beauty,Makeup,Stride,4864.66,15914.02,Model 146
+PROD00147,Aster Skincare,Beauty,Skincare,Aster,10611.82,13659.66,Model 147
+PROD00148,Aster Non-fiction,Books,Non-fiction,Aster,17130.9,27186.55,Model 148
+PROD00149,TechEdge Kitchenware,Home & Kitchen,Kitchenware,Stride,14522.46,19380.92,Model 149
+PROD00150,UrbanNest Kitchenware,Home & Kitchen,Kitchenware,Veda,11695.18,27808.4,Model 150
+PROD00151,TechEdge Educational,Books,Educational,Aarohi,260.66,24363.14,Model 151
+PROD00152,PureGlow Audio,Electronics,Audio,PureGlow,13104.86,26565.96,Model 152
+PROD00153,Aarohi Furniture,Home & Kitchen,Furniture,PixelPro,12008.77,14170.35,Model 153
+PROD00154,UrbanNest Personal Care,Beauty,Personal Care,PixelPro,4142.33,4887.95,Model 154
+PROD00155,UrbanNest Makeup,Beauty,Makeup,HomeCraft,14586.29,17211.82,Model 155
+PROD00156,UrbanNest Accessories,Electronics,Accessories,Stride,17753.35,23923.03,Model 156
+PROD00157,PureGlow Laptops,Electronics,Laptops,UrbanNest,10420.07,12295.68,Model 157
+PROD00158,Aarohi Smartphones,Electronics,Smartphones,PureGlow,10532.07,22760.17,Model 158
+PROD00159,TechEdge Audio,Electronics,Audio,TechEdge,9361.14,25688.37,Model 159
+PROD00160,Veda Footwear,Fashion,Footwear,Aster,1190.37,11254.91,Model 160
+PROD00161,TechEdge Home Decor,Home & Kitchen,Home Decor,Aster,11939.6,20174.7,Model 161
+PROD00162,UrbanNest Laptops,Electronics,Laptops,HomeCraft,1697.59,16014.37,Model 162
+PROD00163,HomeCraft Women Clothing,Fashion,Women Clothing,TechEdge,8263.11,14357.3,Model 163
+PROD00164,PixelPro Skincare,Beauty,Skincare,HomeCraft,16901.14,19943.35,Model 164
+PROD00165,TechEdge Makeup,Beauty,Makeup,TechEdge,3807.12,14358.08,Model 165
+PROD00166,Nova Men Clothing,Fashion,Men Clothing,PixelPro,3054.78,27704.22,Model 166
+PROD00167,HomeCraft Kitchenware,Home & Kitchen,Kitchenware,Nova,3962.92,28477.26,Model 167
+PROD00168,UrbanNest Laptops,Electronics,Laptops,PureGlow,2256.96,21326.18,Model 168
+PROD00169,Aster Makeup,Beauty,Makeup,Nova,4598.17,10751.72,Model 169
+PROD00170,PureGlow Furniture,Home & Kitchen,Furniture,Nova,11611.64,13701.74,Model 170
+PROD00171,PureGlow Furniture,Home & Kitchen,Furniture,Aarohi,7866.99,22129.23,Model 171
+PROD00172,Nova Women Clothing,Fashion,Women Clothing,Aster,5907.67,22372.66,Model 172
+PROD00173,Veda Makeup,Beauty,Makeup,TechEdge,189.43,26647.5,Model 173
+PROD00174,Aster Haircare,Beauty,Haircare,UrbanNest,14221.52,28470.29,Model 174
+PROD00175,TechEdge Men Clothing,Fashion,Men Clothing,UrbanNest,11013.15,12995.52,Model 175
+PROD00176,HomeCraft Accessories,Fashion,Accessories,PixelPro,7356.05,29429.39,Model 176
+PROD00177,Stride Furniture,Home & Kitchen,Furniture,HomeCraft,5814.2,23366.76,Model 177
+PROD00178,Nova Home Decor,Home & Kitchen,Home Decor,Stride,9747.83,26064.97,Model 178
+PROD00179,Stride Accessories,Electronics,Accessories,Aarohi,16879.63,22156.29,Model 179
+PROD00180,PureGlow Furniture,Home & Kitchen,Furniture,UrbanNest,5077.63,15757.32,Model 180
+PROD00181,Aarohi Footwear,Fashion,Footwear,PixelPro,813.57,16106.94,Model 181
+PROD00182,Veda Men Clothing,Fashion,Men Clothing,Aster,5227.52,17042.73,Model 182
+PROD00183,Aster Accessories,Electronics,Accessories,Aarohi,907.5,27299.06,Model 183
+PROD00184,Stride Fitness,Sports,Fitness,Stride,11572.35,13655.37,Model 184
+PROD00185,PixelPro Home Decor,Home & Kitchen,Home Decor,Veda,6005.09,7086.01,Model 185
+PROD00186,UrbanNest Audio,Electronics,Audio,Aster,11894.0,14034.92,Model 186
+PROD00187,Nova Women Clothing,Fashion,Women Clothing,PureGlow,14857.02,28019.73,Model 187
+PROD00188,Aster Footwear,Fashion,Footwear,PixelPro,7039.0,13187.08,Model 188
+PROD00189,TechEdge Furniture,Home & Kitchen,Furniture,HomeCraft,6080.21,15795.27,Model 189
+PROD00190,Aster Men Clothing,Fashion,Men Clothing,Nova,13494.02,29583.78,Model 190
+PROD00191,UrbanNest Furniture,Home & Kitchen,Furniture,Veda,10375.74,27313.56,Model 191
+PROD00192,PixelPro Audio,Electronics,Audio,PureGlow,8001.74,19550.28,Model 192
+PROD00193,Stride Audio,Electronics,Audio,Veda,7290.52,10929.47,Model 193
+PROD00194,PixelPro Men Clothing,Fashion,Men Clothing,UrbanNest,15113.59,17834.04,Model 194
+PROD00195,HomeCraft Home Decor,Home & Kitchen,Home Decor,UrbanNest,15898.23,18759.91,Model 195
+PROD00196,Aarohi Makeup,Beauty,Makeup,PureGlow,12419.92,23791.45,Model 196
+PROD00197,Aarohi Accessories,Electronics,Accessories,Aarohi,10537.37,16335.81,Model 197
+PROD00198,PureGlow Personal Care,Beauty,Personal Care,Aarohi,776.63,4768.51,Model 198
+PROD00199,PureGlow Men Clothing,Fashion,Men Clothing,Stride,13706.28,19278.47,Model 199
+PROD00200,HomeCraft Accessories,Electronics,Accessories,HomeCraft,12638.96,20992.77,Model 200
+PROD00201,PixelPro Accessories,Electronics,Accessories,Aarohi,15897.56,18759.12,Model 201
+PROD00202,TechEdge Fiction,Books,Fiction,Veda,5041.43,12645.9,Model 202
+PROD00203,TechEdge Women Clothing,Fashion,Women Clothing,Nova,3415.13,22830.06,Model 203
+PROD00204,Stride Appliances,Home & Kitchen,Appliances,Veda,6909.57,8153.29,Model 204
+PROD00205,UrbanNest Home Decor,Home & Kitchen,Home Decor,PureGlow,891.6,2752.02,Model 205
+PROD00206,Aster Outdoor,Sports,Outdoor,Stride,8323.77,9822.05,Model 206
+PROD00207,Aarohi Footwear,Fashion,Footwear,Aster,16961.12,28053.62,Model 207
+PROD00208,TechEdge Makeup,Beauty,Makeup,Aster,13422.73,25566.8,Model 208
+PROD00209,Aarohi Accessories,Fashion,Accessories,Veda,10261.08,19084.62,Model 209
+PROD00210,Veda Makeup,Beauty,Makeup,Aster,6149.12,12472.03,Model 210
+PROD00211,PixelPro Kitchenware,Home & Kitchen,Kitchenware,Nova,11586.46,16607.98,Model 211
+PROD00212,TechEdge Kitchenware,Home & Kitchen,Kitchenware,Veda,8789.35,18916.75,Model 212
+PROD00213,PureGlow Fitness,Sports,Fitness,Aster,17672.67,20853.75,Model 213
+PROD00214,PureGlow Laptops,Electronics,Laptops,PureGlow,900.51,15429.28,Model 214
+PROD00215,UrbanNest Haircare,Beauty,Haircare,HomeCraft,8343.84,11889.32,Model 215
+PROD00216,PixelPro Audio,Electronics,Audio,TechEdge,5254.79,24350.73,Model 216
+PROD00217,Aster Accessories,Fashion,Accessories,Stride,2295.05,24363.0,Model 217
+PROD00218,Aster Footwear,Fashion,Footwear,Nova,11014.0,12996.52,Model 218
+PROD00219,Stride Men Clothing,Fashion,Men Clothing,UrbanNest,16251.09,19176.29,Model 219
+PROD00220,PureGlow Men Clothing,Fashion,Men Clothing,Aarohi,1896.65,7804.17,Model 220
+PROD00221,Nova Haircare,Beauty,Haircare,Veda,17732.98,20924.92,Model 221
+PROD00222,Aster Laptops,Electronics,Laptops,HomeCraft,9327.99,20037.3,Model 222
+PROD00223,Stride Footwear,Fashion,Footwear,Nova,5829.43,16406.78,Model 223
+PROD00224,HomeCraft Smartphones,Electronics,Smartphones,PureGlow,10053.64,20573.8,Model 224
+PROD00225,Nova Laptops,Electronics,Laptops,PureGlow,5590.44,28447.43,Model 225
+PROD00226,Aarohi Outdoor,Sports,Outdoor,Veda,437.04,25888.07,Model 226
+PROD00227,PureGlow Educational,Books,Educational,UrbanNest,2379.3,28617.26,Model 227
+PROD00228,Aster Footwear,Fashion,Footwear,TechEdge,833.59,13504.31,Model 228
+PROD00229,Aster Educational,Books,Educational,Aarohi,10904.55,12867.37,Model 229
+PROD00230,Aster Laptops,Electronics,Laptops,HomeCraft,15893.15,22201.69,Model 230
+PROD00231,Veda Accessories,Electronics,Accessories,Stride,3234.23,7698.15,Model 231
+PROD00232,Aster Laptops,Electronics,Laptops,Nova,9857.51,19798.11,Model 232
+PROD00233,HomeCraft Kitchenware,Home & Kitchen,Kitchenware,Nova,1515.25,27172.64,Model 233
+PROD00234,HomeCraft Laptops,Electronics,Laptops,PixelPro,4935.95,15268.07,Model 234
+PROD00235,Aarohi Fitness,Sports,Fitness,PureGlow,14147.23,16693.73,Model 235
+PROD00236,Stride Skincare,Beauty,Skincare,UrbanNest,17197.02,29081.58,Model 236
+PROD00237,Aster Furniture,Home & Kitchen,Furniture,Aster,8136.6,9601.19,Model 237
+PROD00238,Stride Women Clothing,Fashion,Women Clothing,Veda,15513.22,22498.62,Model 238
+PROD00239,Nova Accessories,Electronics,Accessories,Aster,5140.47,16997.95,Model 239
+PROD00240,TechEdge Personal Care,Beauty,Personal Care,HomeCraft,16521.65,19495.55,Model 240
+PROD00241,Veda Fiction,Books,Fiction,Aster,617.48,11583.09,Model 241
+PROD00242,TechEdge Home Decor,Home & Kitchen,Home Decor,UrbanNest,16316.44,19253.4,Model 242
+PROD00243,HomeCraft Appliances,Home & Kitchen,Appliances,UrbanNest,16753.07,19768.62,Model 243
+PROD00244,Aster Furniture,Home & Kitchen,Furniture,Nova,583.43,17379.87,Model 244
+PROD00245,Aster Audio,Electronics,Audio,Aarohi,6869.21,22141.44,Model 245
+PROD00246,PixelPro Laptops,Electronics,Laptops,PureGlow,8874.45,21495.12,Model 246
+PROD00247,PixelPro Equipment,Sports,Equipment,Nova,11244.99,13269.09,Model 247
+PROD00248,Aster Fitness,Sports,Fitness,Veda,6428.76,20837.66,Model 248
+PROD00249,Nova Kitchenware,Home & Kitchen,Kitchenware,HomeCraft,16148.74,19055.51,Model 249
+PROD00250,Nova Men Clothing,Fashion,Men Clothing,TechEdge,17861.23,21076.25,Model 250
+PROD00251,Nova Educational,Books,Educational,Veda,8797.23,20729.95,Model 251
+PROD00252,Nova Home Decor,Home & Kitchen,Home Decor,Aster,1814.31,5282.82,Model 252
+PROD00253,Aster Kitchenware,Home & Kitchen,Kitchenware,Stride,16064.87,18956.55,Model 253
+PROD00254,Aarohi Women Clothing,Fashion,Women Clothing,Veda,13368.21,15774.49,Model 254
+PROD00255,PureGlow Fiction,Books,Fiction,Veda,16134.73,19038.98,Model 255
+PROD00256,Aster Footwear,Fashion,Footwear,Nova,6730.41,7941.88,Model 256
+PROD00257,Aster Accessories,Electronics,Accessories,PixelPro,4417.9,15907.41,Model 257
+PROD00258,Stride Furniture,Home & Kitchen,Furniture,HomeCraft,14527.5,17142.45,Model 258
+PROD00259,TechEdge Haircare,Beauty,Haircare,TechEdge,3762.42,12291.65,Model 259
+PROD00260,TechEdge Skincare,Beauty,Skincare,Aster,12563.25,25528.48,Model 260
+PROD00261,Aster Footwear,Fashion,Footwear,Nova,12743.8,29861.79,Model 261
+PROD00262,Aster Personal Care,Beauty,Personal Care,Stride,14225.82,20939.97,Model 262
+PROD00263,Aster Men Clothing,Fashion,Men Clothing,Stride,2808.77,6346.29,Model 263
+PROD00264,Veda Men Clothing,Fashion,Men Clothing,Aarohi,7982.38,21445.3,Model 264
+PROD00265,Stride Equipment,Sports,Equipment,UrbanNest,17473.24,22596.22,Model 265
+PROD00266,Aster Accessories,Electronics,Accessories,HomeCraft,4300.86,24958.52,Model 266
+PROD00267,PixelPro Sportswear,Sports,Sportswear,PureGlow,6050.51,27976.68,Model 267
+PROD00268,Aarohi Men Clothing,Fashion,Men Clothing,HomeCraft,7932.29,26932.52,Model 268
+PROD00269,UrbanNest Women Clothing,Fashion,Women Clothing,PixelPro,10416.41,25975.72,Model 269
+PROD00270,PixelPro Equipment,Sports,Equipment,Aster,17619.56,20791.08,Model 270
+PROD00271,Aarohi Laptops,Electronics,Laptops,Aster,6441.81,16978.96,Model 271
+PROD00272,PixelPro Smartphones,Electronics,Smartphones,Stride,1686.78,23235.53,Model 272
+PROD00273,Aster Children,Books,Children,Stride,6362.21,28566.94,Model 273
+PROD00274,Stride Accessories,Fashion,Accessories,PixelPro,15735.6,18568.01,Model 274
+PROD00275,Stride Accessories,Electronics,Accessories,HomeCraft,13240.2,15623.44,Model 275
+PROD00276,UrbanNest Accessories,Fashion,Accessories,Veda,3748.1,4422.76,Model 276
+PROD00277,TechEdge Home Decor,Home & Kitchen,Home Decor,PixelPro,16151.44,28226.06,Model 277
+PROD00278,TechEdge Makeup,Beauty,Makeup,Veda,8055.37,9505.34,Model 278
+PROD00279,Aarohi Haircare,Beauty,Haircare,Nova,1402.08,27233.16,Model 279
+PROD00280,HomeCraft Sportswear,Sports,Sportswear,PureGlow,14677.57,26663.84,Model 280
+PROD00281,Aster Haircare,Beauty,Haircare,PureGlow,16770.57,21078.68,Model 281
+PROD00282,Aarohi Men Clothing,Fashion,Men Clothing,Aarohi,508.25,19748.65,Model 282
+PROD00283,Aster Accessories,Electronics,Accessories,PureGlow,5156.02,6084.1,Model 283
+PROD00284,Stride Home Decor,Home & Kitchen,Home Decor,UrbanNest,7107.82,12148.38,Model 284
+PROD00285,PixelPro Kitchenware,Home & Kitchen,Kitchenware,Aster,10636.73,17142.61,Model 285
+PROD00286,TechEdge Fitness,Sports,Fitness,UrbanNest,8227.89,9708.91,Model 286
+PROD00287,UrbanNest Furniture,Home & Kitchen,Furniture,UrbanNest,10783.93,12725.04,Model 287
+PROD00288,Veda Equipment,Sports,Equipment,Veda,5602.11,11690.89,Model 288
+PROD00289,TechEdge Sportswear,Sports,Sportswear,PureGlow,13045.1,26660.4,Model 289
+PROD00290,HomeCraft Fiction,Books,Fiction,Aster,471.29,28989.86,Model 290
+PROD00291,Aarohi Fiction,Books,Fiction,PureGlow,14894.83,17575.9,Model 291
+PROD00292,Veda Women Clothing,Fashion,Women Clothing,HomeCraft,4865.22,22372.25,Model 292
+PROD00293,HomeCraft Audio,Electronics,Audio,Stride,5674.82,8614.7,Model 293
+PROD00294,PureGlow Home Decor,Home & Kitchen,Home Decor,Stride,8906.89,10510.13,Model 294
+PROD00295,Aarohi Appliances,Home & Kitchen,Appliances,Nova,9546.08,11264.37,Model 295
+PROD00296,Stride Accessories,Electronics,Accessories,PixelPro,8395.24,24174.57,Model 296
+PROD00297,Aarohi Home Decor,Home & Kitchen,Home Decor,UrbanNest,17094.37,20171.36,Model 297
+PROD00298,UrbanNest Fitness,Sports,Fitness,Aster,1381.49,5984.22,Model 298
+PROD00299,Aarohi Smartphones,Electronics,Smartphones,PixelPro,16084.29,27712.37,Model 299
+PROD00300,PureGlow Footwear,Fashion,Footwear,Veda,17490.63,21453.87,Model 300
+PROD00301,HomeCraft Fitness,Sports,Fitness,TechEdge,6556.37,17062.89,Model 301
+PROD00302,Stride Children,Books,Children,Aarohi,9981.1,11777.7,Model 302
+PROD00303,PureGlow Fitness,Sports,Fitness,PixelPro,353.92,1143.16,Model 303
+PROD00304,Aster Haircare,Beauty,Haircare,Stride,8518.09,25557.18,Model 304
+PROD00305,Nova Smartphones,Electronics,Smartphones,PureGlow,17445.43,26832.47,Model 305
+PROD00306,Aster Furniture,Home & Kitchen,Furniture,UrbanNest,5978.07,21534.06,Model 306
+PROD00307,Veda Appliances,Home & Kitchen,Appliances,Aarohi,4888.01,6591.42,Model 307
+PROD00308,Veda Fiction,Books,Fiction,Aarohi,4094.01,4830.93,Model 308
+PROD00309,TechEdge Smartphones,Electronics,Smartphones,UrbanNest,8483.86,22301.97,Model 309
+PROD00310,Aster Accessories,Fashion,Accessories,Aster,17374.23,28395.02,Model 310
+PROD00311,Stride Children,Books,Children,TechEdge,3458.9,6054.34,Model 311
+PROD00312,UrbanNest Audio,Electronics,Audio,PixelPro,7772.91,12051.46,Model 312
+PROD00313,Nova Personal Care,Beauty,Personal Care,Nova,9956.55,11748.73,Model 313
+PROD00314,Nova Laptops,Electronics,Laptops,PureGlow,225.79,1196.85,Model 314
+PROD00315,UrbanNest Men Clothing,Fashion,Men Clothing,HomeCraft,9600.52,28293.23,Model 315
+PROD00316,PureGlow Footwear,Fashion,Footwear,Stride,6692.53,20190.38,Model 316
+PROD00317,HomeCraft Home Decor,Home & Kitchen,Home Decor,Stride,4582.9,9799.3,Model 317
+PROD00318,TechEdge Fitness,Sports,Fitness,TechEdge,9466.29,18240.85,Model 318
+PROD00319,Nova Laptops,Electronics,Laptops,PureGlow,15620.56,18477.0,Model 319
+PROD00320,Stride Footwear,Fashion,Footwear,PureGlow,1551.85,4902.57,Model 320
+PROD00321,UrbanNest Women Clothing,Fashion,Women Clothing,PixelPro,8977.0,10592.86,Model 321
+PROD00322,PureGlow Accessories,Electronics,Accessories,UrbanNest,15751.62,19053.7,Model 322
+PROD00323,PixelPro Kitchenware,Home & Kitchen,Kitchenware,PixelPro,8508.53,13526.39,Model 323
+PROD00324,UrbanNest Furniture,Home & Kitchen,Furniture,Aster,816.47,5832.7,Model 324
+PROD00325,PureGlow Skincare,Beauty,Skincare,Stride,345.44,9352.33,Model 325
+PROD00326,Veda Skincare,Beauty,Skincare,TechEdge,16518.96,29624.62,Model 326
+PROD00327,Aster Home Decor,Home & Kitchen,Home Decor,UrbanNest,3979.62,12505.54,Model 327
+PROD00328,Aarohi Laptops,Electronics,Laptops,Aarohi,6623.77,7816.05,Model 328
+PROD00329,HomeCraft Kitchenware,Home & Kitchen,Kitchenware,PixelPro,17337.76,27014.53,Model 329
+PROD00330,PureGlow Footwear,Fashion,Footwear,Aster,3463.08,7199.9,Model 330
+PROD00331,PixelPro Footwear,Fashion,Footwear,Stride,17602.48,26485.02,Model 331
+PROD00332,Aster Furniture,Home & Kitchen,Furniture,Nova,3998.1,29657.24,Model 332
+PROD00333,Nova Appliances,Home & Kitchen,Appliances,Veda,3628.71,12388.8,Model 333
+PROD00334,PixelPro Footwear,Fashion,Footwear,Aarohi,4539.77,28796.79,Model 334
+PROD00335,Nova Sportswear,Sports,Sportswear,Stride,12884.47,24849.38,Model 335
+PROD00336,HomeCraft Smartphones,Electronics,Smartphones,PureGlow,16252.2,19177.6,Model 336
+PROD00337,Nova Haircare,Beauty,Haircare,HomeCraft,351.89,18153.97,Model 337
+PROD00338,PureGlow Kitchenware,Home & Kitchen,Kitchenware,HomeCraft,2453.73,29574.6,Model 338
+PROD00339,Aarohi Audio,Electronics,Audio,TechEdge,16967.76,20021.96,Model 339
+PROD00340,Aarohi Footwear,Fashion,Footwear,Aarohi,1983.92,6472.82,Model 340
+PROD00341,Aarohi Women Clothing,Fashion,Women Clothing,Veda,4387.65,11225.83,Model 341
+PROD00342,Aarohi Accessories,Fashion,Accessories,Stride,14199.03,16754.86,Model 342
+PROD00343,Stride Furniture,Home & Kitchen,Furniture,Aster,1408.02,1934.51,Model 343
+PROD00344,UrbanNest Women Clothing,Fashion,Women Clothing,HomeCraft,3317.52,5526.97,Model 344
+PROD00345,Aster Kitchenware,Home & Kitchen,Kitchenware,UrbanNest,10856.41,23524.78,Model 345
+PROD00346,Aarohi Smartphones,Electronics,Smartphones,PureGlow,16994.95,20054.04,Model 346
+PROD00347,Veda Fitness,Sports,Fitness,TechEdge,14849.92,17522.91,Model 347
+PROD00348,Stride Women Clothing,Fashion,Women Clothing,UrbanNest,13244.6,15628.63,Model 348
+PROD00349,UrbanNest Audio,Electronics,Audio,PureGlow,6245.05,28463.19,Model 349
+PROD00350,TechEdge Furniture,Home & Kitchen,Furniture,PureGlow,9468.51,11172.84,Model 350
+PROD00351,TechEdge Men Clothing,Fashion,Men Clothing,Nova,5970.83,23970.68,Model 351
+PROD00352,Aster Fitness,Sports,Fitness,Veda,1385.88,20322.38,Model 352
+PROD00353,Aster Kitchenware,Home & Kitchen,Kitchenware,HomeCraft,7659.05,9037.68,Model 353
+PROD00354,UrbanNest Accessories,Electronics,Accessories,PixelPro,7874.13,9291.47,Model 354
+PROD00355,Stride Accessories,Electronics,Accessories,PureGlow,1511.26,29030.04,Model 355
+PROD00356,Stride Kitchenware,Home & Kitchen,Kitchenware,Aarohi,3813.75,12578.43,Model 356
+PROD00357,PixelPro Accessories,Electronics,Accessories,PureGlow,759.29,17172.37,Model 357
+PROD00358,Aster Educational,Books,Educational,TechEdge,16634.6,19628.83,Model 358
+PROD00359,Veda Appliances,Home & Kitchen,Appliances,Aster,13588.37,16034.28,Model 359
+PROD00360,PureGlow Smartphones,Electronics,Smartphones,Aarohi,16092.76,28265.4,Model 360
+PROD00361,PureGlow Equipment,Sports,Equipment,Aarohi,8230.06,16300.29,Model 361
+PROD00362,Veda Furniture,Home & Kitchen,Furniture,TechEdge,10671.48,29724.29,Model 362
+PROD00363,TechEdge Women Clothing,Fashion,Women Clothing,Aarohi,17863.18,21078.55,Model 363
+PROD00364,PureGlow Outdoor,Sports,Outdoor,PureGlow,9121.2,10914.65,Model 364
+PROD00365,PixelPro Smartphones,Electronics,Smartphones,Veda,2980.34,21840.58,Model 365
+PROD00366,PureGlow Appliances,Home & Kitchen,Appliances,Aster,11652.52,16631.78,Model 366
+PROD00367,TechEdge Equipment,Sports,Equipment,UrbanNest,11509.86,16271.42,Model 367
+PROD00368,TechEdge Accessories,Fashion,Accessories,Aarohi,10546.82,19380.35,Model 368
+PROD00369,Aarohi Men Clothing,Fashion,Men Clothing,TechEdge,6132.18,7235.97,Model 369
+PROD00370,TechEdge Skincare,Beauty,Skincare,TechEdge,15770.6,18609.31,Model 370
+PROD00371,TechEdge Kitchenware,Home & Kitchen,Kitchenware,PureGlow,5115.8,6036.64,Model 371
+PROD00372,HomeCraft Personal Care,Beauty,Personal Care,Aarohi,3479.53,13324.49,Model 372
+PROD00373,Veda Appliances,Home & Kitchen,Appliances,Stride,14255.21,24426.57,Model 373
+PROD00374,Nova Appliances,Home & Kitchen,Appliances,UrbanNest,9726.84,20727.15,Model 374
+PROD00375,Aster Audio,Electronics,Audio,Aarohi,7848.07,9260.72,Model 375
+PROD00376,TechEdge Accessories,Fashion,Accessories,PureGlow,1126.09,25383.33,Model 376
+PROD00377,Stride Smartphones,Electronics,Smartphones,HomeCraft,10006.81,12451.19,Model 377
+PROD00378,UrbanNest Audio,Electronics,Audio,PureGlow,9937.32,14605.19,Model 378
+PROD00379,Aarohi Outdoor,Sports,Outdoor,PureGlow,17048.1,20116.76,Model 379
+PROD00380,PixelPro Men Clothing,Fashion,Men Clothing,PureGlow,3179.26,15994.57,Model 380
+PROD00381,HomeCraft Home Decor,Home & Kitchen,Home Decor,HomeCraft,14856.92,17531.17,Model 381
+PROD00382,TechEdge Smartphones,Electronics,Smartphones,HomeCraft,13130.71,15494.24,Model 382
+PROD00383,Veda Fitness,Sports,Fitness,PureGlow,9590.24,15037.03,Model 383
+PROD00384,Aarohi Women Clothing,Fashion,Women Clothing,Nova,4179.5,26514.79,Model 384
+PROD00385,Nova Appliances,Home & Kitchen,Appliances,Aster,723.17,29533.79,Model 385
+PROD00386,TechEdge Outdoor,Sports,Outdoor,Aarohi,10682.38,12605.21,Model 386
+PROD00387,UrbanNest Equipment,Sports,Equipment,PixelPro,11734.22,22303.41,Model 387
+PROD00388,HomeCraft Accessories,Fashion,Accessories,Nova,12976.85,23791.03,Model 388
+PROD00389,Stride Furniture,Home & Kitchen,Furniture,Nova,4480.27,11432.74,Model 389
+PROD00390,Nova Personal Care,Beauty,Personal Care,Veda,9601.57,27830.15,Model 390
+PROD00391,HomeCraft Smartphones,Electronics,Smartphones,PureGlow,802.59,28303.6,Model 391
+PROD00392,Stride Skincare,Beauty,Skincare,Nova,6825.08,11485.12,Model 392
+PROD00393,UrbanNest Women Clothing,Fashion,Women Clothing,Aarohi,16743.19,19756.96,Model 393
+PROD00394,Nova Audio,Electronics,Audio,Veda,6313.15,11871.92,Model 394
+PROD00395,Aarohi Accessories,Fashion,Accessories,Stride,17473.39,27010.33,Model 395
+PROD00396,UrbanNest Men Clothing,Fashion,Men Clothing,PureGlow,14178.64,25322.06,Model 396
+PROD00397,HomeCraft Makeup,Beauty,Makeup,PixelPro,1836.15,2166.66,Model 397
+PROD00398,Aarohi Smartphones,Electronics,Smartphones,Aarohi,9039.48,19347.32,Model 398
+PROD00399,Aarohi Appliances,Home & Kitchen,Appliances,TechEdge,12963.63,18534.6,Model 399
+PROD00400,Stride Women Clothing,Fashion,Women Clothing,Stride,17917.17,21142.26,Model 400
+PROD00401,UrbanNest Haircare,Beauty,Haircare,PureGlow,10102.99,11921.53,Model 401
+PROD00402,PixelPro Home Decor,Home & Kitchen,Home Decor,TechEdge,13123.94,22636.35,Model 402
+PROD00403,Aarohi Audio,Electronics,Audio,TechEdge,6579.45,11646.42,Model 403
+PROD00404,Aarohi Outdoor,Sports,Outdoor,Aster,12342.69,28779.55,Model 404
+PROD00405,TechEdge Accessories,Fashion,Accessories,Veda,976.11,12386.16,Model 405
+PROD00406,TechEdge Personal Care,Beauty,Personal Care,Veda,3581.01,10693.37,Model 406
+PROD00407,UrbanNest Women Clothing,Fashion,Women Clothing,PureGlow,16316.01,22010.08,Model 407
+PROD00408,Aarohi Equipment,Sports,Equipment,HomeCraft,12373.37,14600.58,Model 408
+PROD00409,PixelPro Accessories,Fashion,Accessories,Aarohi,13646.58,16102.96,Model 409
+PROD00410,Stride Educational,Books,Educational,PureGlow,5520.34,10421.99,Model 410
+PROD00411,UrbanNest Accessories,Fashion,Accessories,PureGlow,8052.93,27601.23,Model 411
+PROD00412,PureGlow Furniture,Home & Kitchen,Furniture,HomeCraft,10613.56,15729.95,Model 412
+PROD00413,PureGlow Accessories,Electronics,Accessories,TechEdge,10784.77,14226.57,Model 413
+PROD00414,Aarohi Kitchenware,Home & Kitchen,Kitchenware,PixelPro,9817.62,11584.79,Model 414
+PROD00415,Aarohi Men Clothing,Fashion,Men Clothing,TechEdge,12399.06,24289.43,Model 415
+PROD00416,Aarohi Men Clothing,Fashion,Men Clothing,HomeCraft,15074.37,17787.76,Model 416
+PROD00417,PixelPro Home Decor,Home & Kitchen,Home Decor,TechEdge,5209.24,19937.51,Model 417
+PROD00418,TechEdge Women Clothing,Fashion,Women Clothing,Stride,5989.16,7067.21,Model 418
+PROD00419,Stride Makeup,Beauty,Makeup,PixelPro,11276.11,24978.73,Model 419
+PROD00420,Aarohi Makeup,Beauty,Makeup,HomeCraft,527.46,20447.33,Model 420
+PROD00421,Aster Skincare,Beauty,Skincare,Stride,5553.33,12297.83,Model 421
+PROD00422,Nova Women Clothing,Fashion,Women Clothing,UrbanNest,10131.43,12810.02,Model 422
+PROD00423,UrbanNest Haircare,Beauty,Haircare,Aarohi,8484.02,10011.14,Model 423
+PROD00424,PixelPro Outdoor,Sports,Outdoor,Aarohi,605.73,20695.85,Model 424
+PROD00425,TechEdge Non-fiction,Books,Non-fiction,Stride,15487.73,18275.52,Model 425
+PROD00426,HomeCraft Accessories,Fashion,Accessories,PureGlow,9948.75,11745.15,Model 426
+PROD00427,TechEdge Haircare,Beauty,Haircare,HomeCraft,2641.97,11925.89,Model 427
+PROD00428,Stride Laptops,Electronics,Laptops,Aarohi,14035.11,16561.43,Model 428
+PROD00429,Nova Footwear,Fashion,Footwear,Nova,15738.65,18571.61,Model 429
+PROD00430,PixelPro Audio,Electronics,Audio,Veda,16648.06,19644.71,Model 430
+PROD00431,Veda Men Clothing,Fashion,Men Clothing,Veda,2171.18,9605.49,Model 431
+PROD00432,PixelPro Footwear,Fashion,Footwear,TechEdge,13820.4,25817.05,Model 432
+PROD00433,TechEdge Children,Books,Children,PureGlow,9922.02,23848.05,Model 433
+PROD00434,Nova Appliances,Home & Kitchen,Appliances,Aarohi,10464.17,14461.01,Model 434
+PROD00435,Veda Men Clothing,Fashion,Men Clothing,Aster,14553.71,17173.38,Model 435
+PROD00436,Stride Appliances,Home & Kitchen,Appliances,Aster,17717.92,20907.15,Model 436
+PROD00437,Stride Personal Care,Beauty,Personal Care,Aster,13755.28,16231.23,Model 437
+PROD00438,Nova Smartphones,Electronics,Smartphones,PureGlow,9683.67,11426.73,Model 438
+PROD00439,Veda Women Clothing,Fashion,Women Clothing,UrbanNest,11554.17,13633.92,Model 439
+PROD00440,TechEdge Children,Books,Children,PureGlow,17168.77,20259.15,Model 440
+PROD00441,Aster Fitness,Sports,Fitness,TechEdge,3329.37,3928.66,Model 441
+PROD00442,Veda Educational,Books,Educational,Veda,9160.06,29162.3,Model 442
+PROD00443,Aarohi Makeup,Beauty,Makeup,PixelPro,14818.52,17485.85,Model 443
+PROD00444,HomeCraft Smartphones,Electronics,Smartphones,Aster,5731.34,29911.77,Model 444
+PROD00445,Aster Kitchenware,Home & Kitchen,Kitchenware,Stride,3661.55,5497.82,Model 445
+PROD00446,PureGlow Home Decor,Home & Kitchen,Home Decor,Aarohi,14560.18,17181.01,Model 446
+PROD00447,Aarohi Equipment,Sports,Equipment,Stride,8772.77,17926.04,Model 447
+PROD00448,HomeCraft Furniture,Home & Kitchen,Furniture,PureGlow,13829.99,16319.39,Model 448
+PROD00449,UrbanNest Footwear,Fashion,Footwear,Aster,13955.76,26628.86,Model 449
+PROD00450,Aster Children,Books,Children,Nova,9787.4,14578.94,Model 450
+PROD00451,Stride Makeup,Beauty,Makeup,PureGlow,7505.03,26734.71,Model 451
+PROD00452,Veda Men Clothing,Fashion,Men Clothing,TechEdge,5889.66,24279.7,Model 452
+PROD00453,TechEdge Kitchenware,Home & Kitchen,Kitchenware,TechEdge,3570.47,17035.22,Model 453
+PROD00454,UrbanNest Home Decor,Home & Kitchen,Home Decor,Nova,6519.95,7693.54,Model 454
+PROD00455,Aarohi Appliances,Home & Kitchen,Appliances,HomeCraft,2181.38,23956.56,Model 455
+PROD00456,PureGlow Fitness,Sports,Fitness,Veda,14007.19,16528.48,Model 456
+PROD00457,PureGlow Accessories,Electronics,Accessories,Nova,7223.84,23907.29,Model 457
+PROD00458,Nova Smartphones,Electronics,Smartphones,Aarohi,11860.36,18761.96,Model 458
+PROD00459,Aarohi Footwear,Fashion,Footwear,Aarohi,17017.35,25796.56,Model 459
+PROD00460,TechEdge Sportswear,Sports,Sportswear,Nova,7354.43,8678.23,Model 460
+PROD00461,Aarohi Furniture,Home & Kitchen,Furniture,HomeCraft,9426.19,13171.23,Model 461
+PROD00462,UrbanNest Furniture,Home & Kitchen,Furniture,Aster,6184.28,20100.03,Model 462
+PROD00463,Stride Laptops,Electronics,Laptops,TechEdge,7640.28,27412.3,Model 463
+PROD00464,PureGlow Personal Care,Beauty,Personal Care,Nova,14503.67,17114.33,Model 464
+PROD00465,UrbanNest Home Decor,Home & Kitchen,Home Decor,Aster,16109.54,19009.26,Model 465
+PROD00466,HomeCraft Sportswear,Sports,Sportswear,Aster,4009.07,21913.55,Model 466
+PROD00467,Stride Children,Books,Children,Aarohi,10199.21,12035.07,Model 467
+PROD00468,PixelPro Accessories,Electronics,Accessories,Nova,14131.46,16675.12,Model 468
+PROD00469,Aster Furniture,Home & Kitchen,Furniture,Aarohi,635.79,3963.07,Model 469
+PROD00470,Aarohi Women Clothing,Fashion,Women Clothing,PureGlow,7730.24,9121.68,Model 470
+PROD00471,PixelPro Accessories,Fashion,Accessories,UrbanNest,16947.16,19997.65,Model 471
+PROD00472,Aster Fitness,Sports,Fitness,HomeCraft,6650.06,14924.13,Model 472
+PROD00473,Aster Accessories,Electronics,Accessories,PixelPro,2802.09,28766.97,Model 473
+PROD00474,UrbanNest Children,Books,Children,Aarohi,11086.59,13082.18,Model 474
+PROD00475,UrbanNest Equipment,Sports,Equipment,Stride,13217.29,17964.29,Model 475
+PROD00476,Veda Personal Care,Beauty,Personal Care,HomeCraft,13528.81,15964.0,Model 476
+PROD00477,HomeCraft Women Clothing,Fashion,Women Clothing,HomeCraft,16222.42,19142.46,Model 477
+PROD00478,Aster Women Clothing,Fashion,Women Clothing,Aarohi,16158.62,19067.17,Model 478
+PROD00479,Aster Accessories,Fashion,Accessories,HomeCraft,16130.95,19034.52,Model 479
+PROD00480,Nova Accessories,Electronics,Accessories,Stride,14514.48,22441.76,Model 480
+PROD00481,PureGlow Accessories,Electronics,Accessories,TechEdge,5451.47,24011.65,Model 481
+PROD00482,HomeCraft Equipment,Sports,Equipment,Nova,11856.33,16885.84,Model 482
+PROD00483,UrbanNest Laptops,Electronics,Laptops,PureGlow,13151.02,21404.18,Model 483
+PROD00484,UrbanNest Furniture,Home & Kitchen,Furniture,Stride,16517.28,19490.39,Model 484
+PROD00485,UrbanNest Footwear,Fashion,Footwear,TechEdge,9689.1,11433.14,Model 485
+PROD00486,Nova Equipment,Sports,Equipment,Stride,6807.54,20530.73,Model 486
+PROD00487,Veda Sportswear,Sports,Sportswear,Aarohi,689.62,27873.29,Model 487
+PROD00488,Nova Personal Care,Beauty,Personal Care,Veda,17791.97,27268.63,Model 488
+PROD00489,Veda Personal Care,Beauty,Personal Care,Nova,16580.63,19565.14,Model 489
+PROD00490,TechEdge Haircare,Beauty,Haircare,TechEdge,10575.59,17669.72,Model 490
+PROD00491,PixelPro Outdoor,Sports,Outdoor,PureGlow,16248.18,19172.85,Model 491
+PROD00492,Stride Accessories,Electronics,Accessories,TechEdge,15763.93,19483.27,Model 492
+PROD00493,Stride Home Decor,Home & Kitchen,Home Decor,Aster,11567.07,26235.87,Model 493
+PROD00494,Nova Skincare,Beauty,Skincare,UrbanNest,3005.3,6235.01,Model 494
+PROD00495,HomeCraft Fiction,Books,Fiction,Stride,842.9,16938.66,Model 495
+PROD00496,Aster Audio,Electronics,Audio,UrbanNest,14786.87,17448.51,Model 496
+PROD00497,Aarohi Furniture,Home & Kitchen,Furniture,HomeCraft,5455.44,6437.42,Model 497
+PROD00498,Aarohi Footwear,Fashion,Footwear,HomeCraft,12185.73,14379.16,Model 498
+PROD00499,Veda Accessories,Electronics,Accessories,TechEdge,9701.02,21792.35,Model 499
+PROD00500,Veda Outdoor,Sports,Outdoor,Aarohi,190.18,28052.21,Model 500
